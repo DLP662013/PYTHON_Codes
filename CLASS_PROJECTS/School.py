@@ -14,11 +14,11 @@ print("\n")
 
 print(f"Enter all the details asked about your school to calculate...")
 print()
-school_name = str(input("Enter the school name, Agent : "))
+school_name = str(input("Enter the school name, Agent : ")).strip().lower()
 total_no_of_students = int(input("Enter how many student are studying in your school, Agent : "))
 fees_per_head = float(input("Enter how much your school charges a student to study in your school (in lakhs (in rupees(₹))) (means the fees), Agent : "))
 total_no_of_teachers = int(input("Enter how many teachers are teaching in your school : ")) - 9
-teacher_salary = str(input("Enter true if your school gives salary based on their subjects, or else false (in rupees(₹)), Agent : ")).strip().lower()
+teacher_salary = str(input("Enter true if your school gives salary based on their subjects, or else false (in rupees(₹)), Agent : "))
 other_costs = float(input("Enter the other costs of your school (in rupees(₹)) (for example -> Electricity, Maintainance), Agent"))
 print()
 total_money = total_no_of_students * fees_per_head
@@ -58,5 +58,3 @@ print(f"Number of teacher teaching in your school : {total_no_of_teachers}")
 print(f"Total money you gain from your school with out salaries and other costs : ₹{total_money}")
 print(f"Total money your school needs to give as Teachers salary : ₹{total_teachers_salary}")
 print(f"Total money you get as profits : ₹{profit}")
-
-
