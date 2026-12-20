@@ -15,8 +15,8 @@ school_name = str(input("Enter your school name, Agent : "))
 no_of_students = int(input("Enter the total number of students stydying in your school, Agent : "))
 no_of_teachers = int(input("Enter the total number of teachers teaching in your school, Agent : "))
 fees = float(input("Enter the total fees to study in your school(in lakhs), Agent (for example -> 6.7 lakhs): "))
-holidays_session = bool(input("Is this is Holiday's session (True/False), Agent :"))
-school_is_runnning = bool(input("Is your school is running (True/False) (means not the holiday session), Agent : "))
+holidays_session = str(input("Is this is Holiday's session (True/False), Agent :"))
+school_is_runnning = str(input("Is your school is running (True/False) (means not the holiday session), Agent : "))
 print()
 
 # Part-2 -> Print the details given by the Agent which is stored in a variable
